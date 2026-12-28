@@ -1,0 +1,10 @@
+{
+  "id": 198570243,
+  "created_at": "2026-12-28T14:58:53.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["mifebpc", "hernanycastro.r-universe.dev"]
+}
